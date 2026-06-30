@@ -1,0 +1,6 @@
+name = "autonomous_ai_logistics_assurance_testbed"
+version = "0.1.0"
+defaultTargets = ["AutonomousAILogisticsAssuranceTestbed"]
+
+[[lean_lib]]
+name = "AutonomousAILogisticsAssuranceTestbed"
