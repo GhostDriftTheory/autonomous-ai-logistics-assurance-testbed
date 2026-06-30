@@ -1,5 +1,9 @@
 # Autonomous AI Logistics Assurance Testbed
 
+![Lean verification](https://github.com/GhostDriftTheory/autonomous-ai-logistics-assurance-testbed/actions/workflows/lean.yml/badge.svg)
+
+**Machine verification:** Lean 4 / Lake verified via GitHub Actions.
+
 This repository contains a Lean 4 formalization and evidence report for the
 Autonomous AI Logistics Assurance Testbed comparison.
 
@@ -44,3 +48,7 @@ implementation.
 
 The supplementary national check is not used as a premise for the main
 SurveyDomain theorems.
+
+This artifact proves consequences from explicitly stated, evidence-backed axioms.
+It does not independently prove the factual truth of the underlying public-source
+claims within this repository.
